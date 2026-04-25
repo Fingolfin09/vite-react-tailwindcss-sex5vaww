@@ -19,13 +19,12 @@ const UniformCard = ({ title, price, description, items, imageUrl, accentColor, 
 
   return (
     <div className={`bg-slate-800 rounded-2xl border-2 border-slate-700 ${style.borderHover} transition-all duration-300 overflow-hidden flex flex-col group shadow-lg shadow-black/50`}>
-      {/* Fondo blanco puro para fusionar los JPGs */}
-      <div className="h-72 flex items-center justify-center p-4 relative overflow-hidden bg-white">
+      {/* Fondo con gradiente y sombra 3D para PNGs transparentes */}
+      <div className="h-72 flex items-center justify-center p-6 relative overflow-hidden bg-gradient-to-br from-slate-200 to-slate-400">
         <img 
           src={imageUrl} 
           alt={title} 
-          /* Se eliminó el drop-shadow para evitar que el cuadro blanco flote, y se ajustó el zoom (scale-105) */
-          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 opacity-95 group-hover:opacity-100 mix-blend-multiply"
+          className="w-full h-full object-contain drop-shadow-2xl group-hover:scale-110 transition-transform duration-700 opacity-95 group-hover:opacity-100"
           onError={(e) => {
             e.target.onerror = null;
             e.target.src = "https://placehold.co/600x800/1e293b/ffffff?text=Falta+Imagen";
@@ -85,7 +84,7 @@ const App = () => {
             title="Camiseta de Juego"
             price="$40.000"
             accentColor="blue"
-            imageUrl="/Camiseta.jpeg" 
+            imageUrl="/Camiseta.png" 
             description="La piel esencial para la batalla. Transpirable, ligera y con el escudo Shark en el pecho, diseñada para la máxima movilidad en la cancha."
             items={["Uso obligatorio en torneos oficiales", "El número de dorsal depende de disponibilidad", "Corte atlético y aerodinámico"]}
             whatsappMessage="¡Hola, Familia Shark! 🦈 Quiero reservar mi Camiseta de Juego Azul."
@@ -94,7 +93,7 @@ const App = () => {
             title="Buso Shark"
             price="$120.000"
             accentColor="zinc"
-            imageUrl="/Buso.jpg" 
+            imageUrl="/Buso.png" 
             description="Protección y estilo para el calentamiento. Diseño cerrado premium (sin cremallera) para mantener la temperatura y máxima comodidad."
             items={["Color: Negro profundo", "Diseño cerrado (sin cremallera frontal)", "Material de alta durabilidad y retención térmica"]}
             whatsappMessage="¡Hola, Familia Shark! 🦈 Quiero reservar mi Buso Negro."
@@ -103,7 +102,7 @@ const App = () => {
             title="Kit Sudadera"
             price="$190.000"
             accentColor="red"
-            imageUrl="/Sudadera.jpeg" 
+            imageUrl="/Sudadera.png" 
             description="El set completo de autoridad. Incluye chaqueta y pantalón térmico para representar al club con elegancia. Distintivo diseño en rojo y negro."
             items={["Color: Rojo Shark con detalles oscuros", "Ajuste ergonómico para atletas", "Bolsillos reforzados con seguridad"]}
             whatsappMessage="¡Hola, Familia Shark! 🦈 Quiero reservar mi Kit Sudadera Rojo."
