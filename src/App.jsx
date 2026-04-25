@@ -82,7 +82,7 @@ const App = () => {
         <div className="grid md:grid-cols-3 gap-8 items-stretch">
           <UniformCard 
             title="Camiseta de Juego"
-            price="$40.000"
+            price="$50.000"
             accentColor="blue"
             imageUrl="/Camiseta.png" 
             description="La piel esencial para la batalla. Transpirable, ligera y con el escudo Shark en el pecho, diseñada para la máxima movilidad en la cancha."
